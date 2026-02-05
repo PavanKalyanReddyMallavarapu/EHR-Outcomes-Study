@@ -1,0 +1,16 @@
+table,field,description,type
+patients,patient_id,Unique patient identifier,int
+patients,dob,Date of birth,date
+patients,sex,Biological sex,category
+patients,race,Race/ethnicity category,category
+patients,index_date,Index visit date,date
+encounters,encounter_id,Unique encounter identifier,int
+encounters,encounter_date,Encounter date,date
+encounters,encounter_type,Inpatient/Outpatient/ED,category
+diagnoses,icd10,ICD-10 code,string
+medications,drug,Medication name,string
+labs,lab_name,Lab name,string
+labs,lab_value,Lab numeric value,float
+outcomes,hospitalized,Binary indicator of hospitalization in follow-up,0/1
+outcomes,tte_days,Time-to-event in days (censored at follow-up),int
+outcomes,event,Event indicator for time-to-event (1=hosp),0/1

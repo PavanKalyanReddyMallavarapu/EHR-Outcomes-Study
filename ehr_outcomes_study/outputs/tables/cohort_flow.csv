@@ -1,0 +1,4 @@
+step,n
+Raw synthetic patients,12000
+Included: age >= 18,12000
+With outcomes present,12000

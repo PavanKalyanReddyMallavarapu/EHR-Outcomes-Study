@@ -1,0 +1,16 @@
+{
+  "study_name": "EHR-Based Outcomes Study for Chronic Disease Patients",
+  "index_date_window": {
+    "start": "2021-01-01",
+    "end": "2022-12-31"
+  },
+  "age_min": 18,
+  "lookback_days": 365,
+  "followup_days": 365,
+  "exposure_definition": "Treatment A initiation within 14 days after index visit",
+  "primary_outcome": "Hospitalization within 365 days",
+  "time_to_event_outcome": "Time to first hospitalization within 365 days",
+  "seed": 42,
+  "n_patients": 12000,
+  "missingness_rate_labs": 0.18
+}
